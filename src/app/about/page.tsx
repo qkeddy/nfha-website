@@ -98,11 +98,11 @@ const fundLeaders: Person[] = [
     name: "Katy Stokes",
     role: "Workforce Housing Fund Development Coordinator",
     bio: [
-      "Katy is an Affordable Housing Advocate and a retired lawyer. She is the Chairperson of the Housing Working Group of the North Fork Civics Association; a Board member of the Southold Peconic Civic Association; a Board member and chairperson of the Audit Committee of BRC, which provides housing and treatment services to thousands of homeless New Yorkers annually; a member of Community Board 4 in Manhattan and co-chair of its Chelsea Land Use committee; and the author of the monthly Neighborhood News column covering Southold and Peconic in the Suffolk Times.",
+      "Katy is an Affordable Housing Advocate and a retired lawyer. She is the Chairperson of the Housing Working Group of the North Fork Civics Coalition; a Board member of the Southold Peconic Civic Association; a Board member and chairperson of the Audit Committee of BRC, which provides housing and treatment services to thousands of homeless New Yorkers annually; a member of Community Board 4 in Manhattan and co-chair of its Chelsea Land Use committee; and the author of the monthly Neighborhood News column covering Southold and Peconic in the Suffolk Times.",
     ],
   },
   {
-    name: "Patricia Kirkpatrick",
+    name: "Pat Kirkpatrick",
     role: "Workforce Housing Fund Development Coordinator",
     bio: [
       "Pat is a multi-faceted Community & Housing Advocate who brings deep and broad experience to solving our affordable housing crisis – with previous 30 years experience as a General Contractor in Fairfield County, CT and Westchester, NY, focused on remodeling houses for resale while maintaining affordability, as well as 5 years working in Affordable Housing in Greenwich, CT and 3 years and counting, currently working on zoning issues in Southold Town with ZUAC. She brings a unique, holistic perspective to do what makes sense for all stakeholders that will benefit the community.",
@@ -340,7 +340,7 @@ export default function AboutPage() {
 
           <div id="fund-leadership" className="mt-20 scroll-mt-28">
             <SectionHeading eyebrow="Workforce Housing Fund" title="Expert leadership">
-              The Fund is managed by Katy Stokes and Patricia Kirkpatrick who,
+              The Fund is managed by Katy Stokes and Pat Kirkpatrick who,
               as Workforce Housing Fund Development Coordinators have the
               authority to represent the NFHA in soliciting funds and
               negotiating the purchase of real property as well as dealing with

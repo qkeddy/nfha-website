@@ -3,7 +3,7 @@ export const site = {
   shortName: "NFHA",
   tagline: "Building Stronger Communities",
   description:
-    "A 40+ year old, mission-driven nonprofit helping low to middle income people on the North Fork of Long Island find, keep and afford a place to call home.",
+    "A 45+ year old, mission-driven nonprofit helping low to middle income people on the North Fork of Long Island find, keep and afford a place to call home.",
   url: "https://northforkhousing.org",
   address: {
     street: "116 South Street",

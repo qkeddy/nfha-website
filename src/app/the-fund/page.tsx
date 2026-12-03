@@ -23,11 +23,16 @@ const workPhotos = [
   { src: "/images/fund/electrician.jpg", alt: "An electrician in a hard hat wiring a panel" },
 ];
 
-const renderings = [
-  { src: "/images/fund/rendering-colonial.jpg", alt: "Rendering of a white colonial-style multifamily house with black shutters" },
-  { src: "/images/fund/rendering-aerial.jpg", alt: "Aerial rendering of three homes around a landscaped courtyard" },
-  { src: "/images/fund/rendering-adu.jpg", alt: "Rendering of a small white accessory dwelling unit" },
-  { src: "/images/fund/rendering-duplex.jpg", alt: "Rendering of a modern farmhouse-style duplex with two garages" },
+/** Existing and in-progress examples (WHF photos in the 12-3-26 assets). */
+const examples = [
+  { src: "/images/fund/examples/1-white-cottage-picket.jpg", alt: "A white cottage behind a picket fence and hedge" },
+  { src: "/images/fund/examples/2-barn-conversion.jpg", alt: "A weathered shingled barn at the end of a driveway beside a cedar-shingled house" },
+  { src: "/images/fund/examples/3-shingled-cottage-patio.jpg", alt: "A gray shingled cottage with a brick chimney and a patio" },
+  { src: "/images/fund/examples/4-cottage-skylight.jpg", alt: "A small cottage with a skylight behind a wooden fence" },
+  { src: "/images/fund/examples/5-garage-conversion.jpg", alt: "A long, low outbuilding with a garage door converted for living space" },
+  { src: "/images/fund/examples/6-adu-construction.jpg", alt: "A two-story accessory dwelling unit under construction behind a house" },
+  { src: "/images/fund/examples/7-farmhouse-before.jpg", alt: "A small, worn farmhouse with a front porch awaiting rehabilitation" },
+  { src: "/images/fund/examples/8-victorian-shingle.jpg", alt: "A shingled Victorian house behind a white picket fence" },
 ];
 
 const mechanisms = [
@@ -102,45 +107,29 @@ export default function FundPage() {
         </div>
       </section>
 
-      {/* AMI band visual */}
-      <section aria-labelledby="ami-heading" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl bg-sand p-8 sm:p-12">
-          <h2 id="ami-heading" className="font-display text-2xl font-bold text-brand-night">
-            Who the Fund serves
-          </h2>
-          <div className="mt-8">
-            <div className="relative h-14 overflow-hidden rounded-full bg-white">
-              <div className="absolute inset-y-0 left-0 w-[40%] bg-sand-deep" />
-              <div className="absolute inset-y-0 left-[40%] w-[20%] bg-brand" />
-              <div className="absolute inset-y-0 left-[60%] right-0 bg-sky-soft/60" />
-              <span className="absolute inset-y-0 left-[40%] flex w-[20%] items-center justify-center text-sm font-bold text-white sm:text-base">
-                80–120%
-              </span>
-            </div>
-            <div className="mt-3 grid grid-cols-[40%_20%_40%] text-xs text-ink-soft sm:text-sm">
-              <span>Traditional affordable programs</span>
-              <span className="text-center font-bold text-brand">Workforce Fund</span>
-              <span className="text-right">Market rate</span>
-            </div>
-          </div>
-          <p className="mt-6 max-w-3xl text-ink-soft">
-            Households in the workforce bracket often earn too much for
-            traditional assistance yet too little to afford local rents and
-            home prices. These first responders and key healthcare and service
-            providers are crucial to community vitality, sustainability and
-            quality of life.
-          </p>
-        </div>
+      {/* The missing middle */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p className="max-w-5xl text-lg leading-relaxed text-ink sm:text-xl">
+          The North Fork&rsquo;s &ldquo;missing middle&rdquo; are the working
+          households who earn between 80% and 120% of the area median income:
+          roughly $105,000 to $158,000 for a two-person household, or $131,000
+          to $197,000 for a family of four. They earn too much for traditional
+          subsidized housing, which mostly serves households below 80% AMI. But
+          in a town where the average home now sells for about $1.2 million,
+          they earn far too little to buy at market prices and there are far
+          too few long-term rentals. These are the teachers, nurses, EMTs, Town
+          employees, small business owners, and skilled tradespeople who keep
+          the community running. Communities thrive when local employees can
+          find stable housing.
+        </p>
       </section>
 
       {/* Why we started it */}
       <section id="why" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <SectionHeading eyebrow="Why we started it" title="Communities run on people">
-          Every industry, our environment, ecosystem and economy is impacted by
-          housing. A vibrant, diverse, thriving and sustainable community relies
-          on people: the missing middle, our present and future. The Fund
-          squarely addresses our Missing Middle labor shortage and attainable
-          housing crisis.
+          Every service and industry, our environment, ecosystem and economy is
+          impacted by housing. A vibrant, diverse, thriving and sustainable
+          community relies on people for quality of life.
         </SectionHeading>
       </section>
 
@@ -149,10 +138,24 @@ export default function FundPage() {
       {/* How it works */}
       <section id="how-it-works" className="bg-sand">
         <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-          <SectionHeading eyebrow="How it works" title="Program mechanisms">
-            The Fund operates through a multi-pronged development model designed
-            to expand the supply of housing affordable to middle-income
-            households (tenants earning 80% to 120% of AMI).
+          <SectionHeading eyebrow="How it works" title="Program mechanisms" className="max-w-4xl">
+            <p>
+              The Fund operates through a multi-pronged development model
+              designed to expand the supply of housing affordable to
+              middle-income households earning 80-120% AMI.
+            </p>
+            <p className="mt-4">
+              <strong className="text-ink">
+                A primary goal of the Workforce Housing Fund is to acquire and
+                preserve existing housing units
+              </strong>{" "}
+              (e.g. cottages and ranch homes with up to 1,200 sq. feet),
+              including those currently operating as short-term rentals, and
+              convert them into year-round rentals for qualified local workforce
+              tenants. Where possible, we also plan to add an Accessory Dwelling
+              Unit (ADU) on the property to maximize the number of rental
+              properties available to local workforce tenants.
+            </p>
           </SectionHeading>
           <ol className="mt-12 grid gap-5 lg:grid-cols-3">
             {mechanisms.map((m, i) => (
@@ -250,15 +253,50 @@ export default function FundPage() {
         </div>
       </section>
 
-      {/* Community housing solutions */}
+      {/* Renovate, rehabilitate, repurpose & revitalize */}
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <SectionHeading title="Community Housing solutions">
-          Renderings courtesy True North Realty Associates.
+        <SectionHeading title="Renovate, Rehabilitate, Repurpose & Revitalize" className="max-w-4xl">
+          <div className="space-y-4">
+            <p>
+              There are numerous solutions to mitigate our housing crisis,
+              either through renovation, rehabilitation or repurposing of
+              existing structures to create new small homes, additions or
+              apartments.
+            </p>
+            <p>
+              <strong className="text-ink">Rehabilitation</strong> makes a
+              building usable or adaptable for modern needs while preserving its
+              historical character and key features, whereas{" "}
+              <strong className="text-ink">Renovation</strong> focuses on
+              updating or improving a space to make it modern, functional, or
+              appealing without prioritizing historical preservation.{" "}
+              <strong className="text-ink">Repurposing</strong> a structure –
+              often called adaptive reuse – is the process of giving an existing
+              building or physical structure a new function rather than
+              demolishing it and building from scratch. It preserves existing
+              materials, lowers carbon emissions from demolition and new
+              construction, and retains architectural character.
+            </p>
+            <p>
+              <strong className="text-ink">Accessory Dwelling Units</strong>,
+              also known as ADU&rsquo;s, can be brought online quickly to make a
+              positive impact across the North Fork. They can be free-standing
+              homes, connected but separate self-sufficient units or extensions
+              of existing homes depending on zoning, septic requirements, need
+              and budget.
+            </p>
+            <p>
+              Some existing and in-progress examples of a variety of styles and
+              sizes that can be seamlessly integrated into the community – in
+              many cases looking like they have always been there – making
+              minimal negative impact.
+            </p>
+          </div>
         </SectionHeading>
         <div className="mt-10 grid gap-3 sm:grid-cols-2">
-          {renderings.map((r) => (
+          {examples.map((r) => (
             <div key={r.src} className="relative aspect-[3/2] overflow-hidden rounded-2xl">
-              <Image src={r.src} alt={r.alt} fill sizes="(min-width: 640px) 50vw, 100vw" className="object-cover" />
+              <Image src={r.src} alt={r.alt} fill sizes="(min-width: 1280px) 620px, (min-width: 640px) 50vw, 100vw" className="object-cover" />
             </div>
           ))}
         </div>

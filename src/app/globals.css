@@ -23,6 +23,10 @@
   --color-lime: #c3e14b;
   --color-plum: #a650ae;
   --color-coral: #f5874a;
+  --color-purple: #9c1c96;
+  --color-red: #e03526;
+  --color-red-deep: #c0281b;
+  --color-mint: #e6f6f1;
 
   --font-sans: var(--font-figtree);
   --font-display: var(--font-outfit);
