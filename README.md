@@ -81,12 +81,13 @@ Commit and push to `main`; Vercel rebuilds and publishes automatically. The URL 
 
 ### Next up
 
+- **Next.js security upgrade (do with the next website update).** As of 2026-12-03, `npm run build` stops with a `SecurityFatalError`: the installed Next.js version has a known vulnerability (re-running the build continues). Run `npx next upgrade --agent=security` from the repo on its own branch, check the preview, then merge with the next batch of changes.
 - **Donations + receipts.** Plan: Stripe (installed from the Vercel Marketplace) → Stripe Checkout from the donate form → Stripe webhook to an API route that (1) upserts the donor and logs the gift in HubSpot and (2) sends a donation acknowledgment email (from HubSpot if the plan supports automated email, otherwise from a Marketplace email service). Turn off Stripe's own receipts once ours are live. Optional later: January year-end giving summaries. **Needs from NFHA:** a Stripe account in NFHA's name (EIN and bank details), a HubSpot private-app token (as a Vercel env var), confirmed 501(c)(3) status and EIN, and receipt wording approved by their accountant (IRS acknowledgment rules apply to gifts of $250+). Until then, `src/app/donate/donation-form.tsx` shows a "being set up" message.
 - **Contact and newsletter forms** currently open a pre-addressed email (`mailto:`). Connect them to HubSpot forms or contacts.
 
 ### Open questions for Brent / NFHA
 
-- **"Since 1988" vs "40+ years"** both come from the PDF but don't agree (38 years). They appear together in the home-page stats row.
+- ~~**"Since 1988" vs "40+ years"**~~ Resolved 2026-12-03: Brent wants "40+ Years" in the headline and "Since 1988" kept in the footer, even though the math doesn't add up.
 - **Social accounts:** the PDF lists Facebook, Instagram, TikTok and LinkedIn, but gives no URLs; the footer icons link to the generic home pages. Quin isn't sure about keeping TikTok. Edit `site.social` in `src/lib/site.ts`.
 - **Higher-resolution photos:** apart from `public/images/renderings/` (supplied 11-4-26), the images in `public/images/` were extracted from the PDF at roughly 460–950px wide. Brent said he'd send cropped JPGs.
 - **Placeholder copy:** "Call ahead to confirm office hours" (Contact) and "Presentations and downloadable guides will be posted here" (Resources) are approved to stay for launch. Sponsors are still to come. (Staff, Fund leadership and advisor bios were added from the 11-4-26 update.) The Services page copy was written from the About page because the PDF only had lorem ipsum there.
