@@ -66,14 +66,16 @@ export default function FundPage() {
             <p className="text-lg font-bold tracking-wider text-sun uppercase sm:text-xl">
               Powered by the North Fork Housing Alliance
             </p>
-            <h1 className="mt-4 font-display text-6xl leading-[0.9] font-bold sm:text-8xl">
+            <h1 className="mt-4 font-display text-6xl leading-[0.9] font-bold sm:text-7xl lg:text-8xl">
               <span className="block text-white">Workforce</span>
               <span className="block text-sky">Housing</span>
               <span className="block text-sky">Fund</span>
             </h1>
           </div>
           {heroPhotos.map((p, i) => (
-            <div key={p.src} className="relative aspect-square">
+            // The first photo sits beside the title block: let it stretch to
+            // the block's height so its bottom edge lines up at every width.
+            <div key={p.src} className={`relative aspect-square ${i === 0 ? "md:aspect-auto" : ""}`}>
               <Image src={p.src} alt={p.alt} fill priority={i === 0} sizes="(min-width: 1280px) 410px, (min-width: 768px) 33vw, 100vw" className="object-cover" />
             </div>
           ))}

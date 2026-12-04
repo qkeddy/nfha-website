@@ -14,6 +14,7 @@ const hamlets = [
   "New Suffolk",
   "Mattituck",
   "Laurel",
+  "Shelter Island",
   "Anywhere on the North Fork",
 ];
 
