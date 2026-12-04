@@ -98,7 +98,7 @@ export default function HomePage() {
             aria-hidden="true"
           />
           <h1 className="absolute inset-x-0 bottom-0 max-w-4xl p-6 font-display text-4xl leading-[0.98] font-bold text-white sm:p-10 sm:text-6xl xl:text-7xl">
-            45+ Years Building a Stronger North Fork Community.
+            40+ Years Building a Stronger North Fork Community.
           </h1>
         </div>
       </section>
@@ -107,7 +107,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-20">
         <p className="max-w-4xl text-lg leading-relaxed text-ink-soft sm:text-xl">
           The <strong className="text-ink">North Fork Housing Alliance</strong>{" "}
-          is a 45+ year old mission-driven nonprofit organization focused on
+          is a 40+ year old mission-driven nonprofit organization focused on
           helping low to middle income people in our community navigate the
           housing market – connecting the dots between properties, tenants,
           landlords, new homebuyers, property owners, developers and local and
